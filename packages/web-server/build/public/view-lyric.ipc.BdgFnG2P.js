@@ -1,0 +1,2 @@
+import{n as e}from"./constants.js";var t=()=>({async inited(){if(console.log(`inited`,window.opener),!window.opener)throw Error(`Desktop lyric window must be opened by the main window`);window.opener.postMessage(e.WIN_CHANNEL_PORT_REQUEST,`*`)}});console.log(`preload win lyric`),window.__anylisten_ipc_init__=({onConnected:e,onDisconnected:n,onFailed:r})=>{e({...t()})};
+//# sourceMappingURL=view-lyric.ipc.BdgFnG2P.js.map

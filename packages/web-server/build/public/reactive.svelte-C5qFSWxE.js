@@ -1,0 +1,2 @@
+import{Cr as e,_r as t,a as n,i as r,pr as i,wr as a}from"./indexr7V9z-UU.js";var o=()=>{let o=a(r.versionInfo);return t(()=>n.on(`updated`,t=>{e(o,t)})),{get val(){return i(o)}}},s=()=>{let o=a(r.ignoreVersion);return t(()=>n.on(`ignore_version_updated`,t=>{e(o,t)})),{get val(){return i(o)}}},c=()=>{let o=a(r.progress);return t(()=>n.on(`download_progress_updated`,t=>{e(o,t)})),{get val(){return i(o)}}};export{s as n,o as r,c as t};
+//# sourceMappingURL=reactive.svelte-C5qFSWxE.js.map
